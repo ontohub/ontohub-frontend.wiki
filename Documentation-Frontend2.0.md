@@ -1,7 +1,8 @@
 # General
 
-This documentation is about the Frontend of ‘Ontohub 2.0’, and describes the basic concept and structure. 
-We want to provide a short overview of the new user interface and the available functions. The website ‘Ontohub.org’ should be improved by a simple and clear design, which gives the user a fast possibility to reach all important functions. This increases the user friendliness.
+<p>This documentation is about the Frontend of ‘Ontohub 2.0’, and describes the basic concept and structure. 
+We want to provide a short overview of the new user interface and the available functions. The website ‘Ontohub.org’ should be improved by a simple and clear design, which gives the user a fast possibility to reach all important functions. This increases the user friendliness.</p>
+<p>In the mobile version is only one panel shown, and there are tabs for switching between panels.</p>
 
 # Landingpage
 
@@ -18,3 +19,12 @@ There are different options or popup selections, like “errors” or “downloa
 And on the right there is the context panel: error list, or commands: prove, translate, git (with staged files (each staged file with show diff action), commit message+button, revert, add to staged, multi-commit). This context panel are directly dependent on the content panel.</p>
 <p>To this view you can add the functions listed below, to create his own view and to simplify both use and navigation. For example, there are n-panels for which the user decides what of the different variants he would like to see (Filebrowser or Content or Context).
 Therefor he select in the different panel the desired function. The different panels have different menu lines depending on the category (see above for content and context).</p>
+<p>The contents are displayed as the rights of the owner determine it. When you don’t use an account, you get only the basic overview and access to the datan and therefore you have only read rights.</p>
+
+# Errors
+
+In the editor, errors are dealt as follows: Errors be displayed at the corresponding lines. After clicking on this line, it will open a popup error message. There is also a popup function “errors” in the menu line of the panel, which allows you to jump back and forth between the errors (via "next error", "previous error").
+
+# History
+
+Another content panel is the history. This shows a list of commits, each with a message, dropdown button (showing list of changed files, each with a button to diff view), diff button (with button to diff view), browse button (jump to repo start page, but for this commit).
