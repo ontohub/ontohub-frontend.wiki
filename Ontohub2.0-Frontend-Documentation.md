@@ -5,5 +5,16 @@ We want to provide a short overview of the new user interface and the available 
 
 # Landingpage
 
-When the user opens the website, he is supposed to get a clear landing page, where the recently updated and featured repositories and ontologies are displayed. After login with your personal account you see additionally your own repositories and this ones, somebody has contributed.
-A menu line should be displayed at the top of the website, which contains a search bar, that varies according to your location (global (all repositories), this organisation/user, this repository, this file, this OMS), and a possibility to login with your account.
+<p>When the user opens the website, he is supposed to get a clear landing page, where the recently updated and featured repositories and ontologies are displayed. After login with your personal account you see additionally your own repositories and this ones, somebody has contributed.</p>
+<p>A menu line should be displayed at the top of the website, which contains a search bar, that varies according to your location (global (all repositories), this organisation/user, this repository, this file, this OMS), and a possibility to login with your account.</p>
+Among other things there is also a detailed search function, which is displayed, by a pop up with a filter function and a foldable input line, next to the simple search.
+
+# Views
+
+<p>There should be a standard view for all accesses, which consists of three modular tabs/panels (general panel structure (default): file browser - content - (optional) context).</p>
+<p>The standard file browser has a normal tree structure (with the complexity: repo -> folder -> file -> OMS/mapping), but you can change it to the graph view.
+The content panel is the standard middle panel, which shows the README.md and OMS details as default. Other content-panels are editor, history, diff, translation and translation-compare.
+There are different options or popup selections, like “errors” or “download”, in the content menu line.
+And on the right there is the context panel: error list, or commands: prove, translate, git (with staged files (each staged file with show diff action), commit message+button, revert, add to staged, multi-commit). This context panel are directly dependent on the content panel.</p>
+<p>To this view you can add the functions listed below, to create his own view and to simplify both use and navigation. For example, there are n-panels for which the user decides what of the different variants he would like to see (Filebrowser or Content or Context).
+Therefor he select in the different panel the desired function. The different panels have different menu lines depending on the category (see above for content and context).</p>
