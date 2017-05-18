@@ -4,12 +4,12 @@ The wireframes dont represent the final version of the concept yet (just an over
  
 *** 
 ## Landingpage New-User:
-<img src="https://raw.githubusercontent.com/ontohub/ontohub-frontend/Ontohub-2.0_user-interface/doc/landingpage-new-user.jpg" width="600">
+<img src="https://raw.githubusercontent.com/tom-krusch/ontohub-frontend/master/doc/landingpage-new-user.jpg" width="600">
  
 *** 
 ## Landingpage Registered-User:
-<img src="https://raw.githubusercontent.com/ontohub/ontohub-frontend/Ontohub-2.0_user-interface/doc/Landingpage-angemeldeter-User.jpg" width="600">
+<img src="https://raw.githubusercontent.com/tom-krusch/ontohub-frontend/master/doc/Landingpage-angemeldeter-User.jpg" width="600">
  
 *** 
 ## Example View with 3 Panels:
-<img src="https://raw.githubusercontent.com/ontohub/ontohub-frontend/Ontohub-2.0_user-interface/doc/Beispiel_View-3Tabs.jpg" width="600">
+<img src="https://raw.githubusercontent.com/tom-krusch/ontohub-frontend/master/doc/Beispiel_View-3Tabs.jpg" width="600">
