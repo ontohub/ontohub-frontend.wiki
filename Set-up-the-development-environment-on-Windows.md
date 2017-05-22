@@ -30,6 +30,9 @@ https://github.com/ontohub/ontohub-frontend.git
   ```
   The first command can take a few minutes.
 
+# Configure the frontend to run without a backend (using mocking data)
+* Set `ENV['ember-cli-mirage']['enabled'] = true` in the [config/environment.js](https://github.com/ontohub/ontohub-frontend/blob/b4c91324391dc6cefc631bb0dc18777c3fb0eb27/config/environment.js#L25) for the development environment (simply replace `false` by `true` in the highlighted line).
+
 # Run the ontohub-frontend
 After the dependencies have been installed, you can start the Ember app.
 * Open the Windows PowerShell in your clone of the ontohub-frontend repository and type:
