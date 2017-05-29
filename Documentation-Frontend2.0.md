@@ -34,6 +34,7 @@ Another content panel is the history. This shows a list of commits, each with a 
 We need to be linked-data compliant and define URLs (loc/ids) for all pages, see also https://github.com/ontohub/ontohub-backend/issues/9  The lod/id for an OMS is `/:user/:repository[/ref/:reference]/oms/:path_to_the_library//:oms`. Here the keyword oms (which is the default and leads to display of the oms details) should be replaced with edit, history, diff etc. Also combinations like oms+edit are possible (although in a first step, we might forbid them). Some combinations, like history+edit, are not useful. Errors need not be mentioned in the loc/id, because they are always displayed when they occur (both in the editor and in a separate list, which can be excluded with a noerrors anchor or query string).
 
 Content panels should have a list of buttons for the possible alternative content panel forms, with the current form highlighted. (An additional "+" button will open a new panel instead of replacing the current one.)
+
 The loc/id can also contain actions as suffix, after a ///. Actions can be prove, translate, git commit, ... An action will open a context panel. The available context actions (shown on the right) depend on the content panel. For example, oms -> prove, translate, edit -> git commit, history -> git revert, git reset, diff -> . If several content panels are shown, the union of actions is enabled. 
 
 File browser should be hidden by default when diff or edit is selected.
