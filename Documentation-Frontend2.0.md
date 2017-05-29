@@ -5,7 +5,8 @@ We want to provide a short overview of the new user interface and the available 
 
 # Landingpage
 
-<p>When the user opens the website, he is supposed to get a clear landing page, where the recently updated and featured repositories and ontologies are displayed. After login with your personal account you see additionally your own repositories and this ones, somebody has contributed.</p>
+<p>When the user opens the website, he is supposed to get a clear landing page, where the featured repositories and popular ontologies are displayed. After login with your personal account you see your own repositories or featured ones, when you don’t have any repositories.
+</p>
 <p>A menu line should be displayed at the top of the website, which contains a search bar, that varies according to your location (global (all repositories), this organisation/user, this repository, this file, this OMS), and a possibility to login with your account.</p>
 Among other things there is also a detailed search function, which is displayed, by a pop up with a filter function and a foldable input line, next to the simple search.
 
