@@ -1,5 +1,5 @@
 >The following pen-and-paper-prototypes represent our concept for the Ontohub2.0 Frontend.
->The concept you can find on the page "Ontohub2.0 Frontend Documentation".
+>The concept you can find on the page "Documentation Frontend2.0".
  
 *** 
 ## Landingpage New-User:
