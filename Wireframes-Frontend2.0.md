@@ -11,4 +11,4 @@
  
 *** 
 ## Example View with 3 Panels:
-<img src="https://raw.githubusercontent.com/tom-krusch/ontohub-frontend/master/doc/Example-View-2Panels.png" width="700">
+<img src="https://raw.githubusercontent.com/tom-krusch/ontohub-frontend/master/doc/Example-View.png" width="700">
