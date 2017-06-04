@@ -17,7 +17,9 @@ Among other things there is also a detailed search function, which is displayed,
 <p>The standard file browser has a normal tree structure (with the complexity: repo -> folder -> file -> OMS/mapping), but you can change it to the graph view.
 The content panel is the standard middle panel, which shows the README.md and OMS details as default. Other content-panels are editor, history, diff, translation and translation-compare.
 There are different options or popup selections, like “errors” or “download”, in the content menu line.
-And on the right there is the context panel: error list, or commands: prove, translate, git (with staged files (each staged file with show diff action), commit message+button, revert, add to staged, multi-commit). This context panel are directly dependent on the content panel.</p>
+And on the right there is the context panel: error list, or commands: prove, translate, git (with staged files (each staged file with show diff action), commit message+button, revert, add to staged, multi-commit). This context panel are directly dependent on the content panel.
+At first you have the filebrowser, from there you can open content panels, which can open context panels.
+</p>
 <p>To this view you can add more subpanels, with the functions listed below, to create your own view and to simplify use and navigation. </p>
 <p>The contents are displayed as the rights of the owner determine it. When you don’t use an account, you get only the basic overview and access to the datan and therefore you have only read rights.</p>
 
