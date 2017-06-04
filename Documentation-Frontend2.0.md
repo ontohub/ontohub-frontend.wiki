@@ -23,6 +23,10 @@ At first you have the filebrowser, from there you can open content panels, which
 <p>To this view you can add more subpanels, with the functions listed below, to create your own view and to simplify use and navigation. </p>
 <p>The contents are displayed as the rights of the owner determine it. When you don’t use an account, you get only the basic overview and access to the datan and therefore you have only read rights.</p>
 
+<p>You can switch the sizes from each subpanel and minimize (hide) them with a simple click on a arrow-button.
+</p>
+
+
 # Errors
 
 In the editor, errors are dealt as follows: Errors be displayed at the corresponding lines. After clicking on this line, it will open a popup error message. There is also a popup function “errors” in the menu line of the panel, which allows you to jump back and forth between the errors (via "next error", "previous error").
