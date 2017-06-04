@@ -20,7 +20,7 @@ There are different options or popup selections, like “errors” or “downloa
 And on the right there is the context panel: error list, or commands: prove, translate, git (with staged files (each staged file with show diff action), commit message+button, revert, add to staged, multi-commit). This context panel are directly dependent on the content panel.
 At first you have the filebrowser, from there you can open content panels, which can open context panels.
 </p>
-<p>To this view you can add more subpanels, with the functions listed below, to create your own view and to simplify use and navigation. </p>
+<p>To this view you can add more subpanels, with the functions listed above, to create your own view and to simplify use and navigation. </p>
 <p>The contents are displayed as the rights of the owner determine it. When you don’t use an account, you get only the basic overview and access to the datan and therefore you have only read rights.</p>
 
 <p>You can switch the sizes from each subpanel and minimize (hide) them with a simple click on a arrow-button.
