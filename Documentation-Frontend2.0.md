@@ -18,8 +18,7 @@ Among other things there is also a detailed search function, which is displayed,
 The content panel is the standard middle panel, which shows the README.md and OMS details as default. Other content-panels are editor, history, diff, translation and translation-compare.
 There are different options or popup selections, like “errors” or “download”, in the content menu line.
 And on the right there is the context panel: error list, or commands: prove, translate, git (with staged files (each staged file with show diff action), commit message+button, revert, add to staged, multi-commit). This context panel are directly dependent on the content panel.</p>
-<p>To this view you can add the functions listed below, to create your own view and to simplify both use and navigation. For example, the user can create n-panels for which he can decides what of the different variants he would like to see (Filebrowser or Content or Context).
-Therefor he select in the different panel the desired function. The different panels have different menu lines depending on the category (see above for content and context).</p>
+<p>To this view you can add more subpanels, with the functions listed below, to create your own view and to simplify use and navigation. </p>
 <p>The contents are displayed as the rights of the owner determine it. When you don’t use an account, you get only the basic overview and access to the datan and therefore you have only read rights.</p>
 
 # Errors
