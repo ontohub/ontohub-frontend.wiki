@@ -21,7 +21,7 @@ and so on.
 
 Scenes (which are code-wise normal components) are created in the `src/scenes` directory, together with sub-scenes and scene-specific components in subdirectories.
 
-Top level scenes are entered into the file `src/routes.js`. Conceptually they are not different from other routes, but since we have to set the scene content together with the scene header, this is how we remove code duplication. Other routes are defined inline (see https://reacttraining.com/react-router/web on how).
+Routes for top level scenes are entered into the file `src/routes.js`. Conceptually they are not different from other routes, but since we have to set the scene content together with the scene header, this is how we remove code duplication. Other routes are defined inline (see https://reacttraining.com/react-router/web on how).
 
 ## API data
 
