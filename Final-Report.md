@@ -1,5 +1,3 @@
-# Final Report
-
 In our final report we want summarize our software project. It is about what we had planned in this project and what we have achieved and what are our results.
 
 # 1. Starting situation
